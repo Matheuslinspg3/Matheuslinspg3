@@ -1,6 +1,6 @@
 {
   "username": "Matheuslinspg3",
-  "fetched_at": "2026-12-06T17:51:04.112641+00:00",
+  "fetched_at": "2026-12-07T22:50:15.740867+00:00",
   "status": "ok",
   "days": [
     {
@@ -1825,8 +1825,13 @@
     },
     {
       "date": "2026-12-06",
-      "count": 7,
+      "count": 8,
       "level": 1
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0,
+      "level": 0
     }
   ]
 }
